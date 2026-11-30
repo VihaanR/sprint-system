@@ -2,7 +2,7 @@
 
 Window: 2026-11-23 to 2026-11-30. Checked against the last report (2026-11-18, removed in `29fa9e4`) and `docs/EVOLUTION_LOG.md` so items aren't repeated.
 
-**Blocked sources:** the session's network policy blocked hn.algolia.com, trendshift.io and simonwillison.net (proxy 403 / DNS refused), so this week has no HN, Trendshift or Simon Willison signal. To include them next run, allow those hosts in the environment's network settings.
+**Blocked sources:** the session's network policy blocked hn.algolia.com, trendshift.io and simonwillison.net (proxy 403 / DNS refused), so this week has no HN, Trendshift or Simon Willison signal. Allow those hosts in the environment's network settings.
 
 ## Top changes (max 3)
 
@@ -17,13 +17,13 @@ No third change cleared the bar.
 
 - Stitch skills: Google's skill library for the Stitch MCP server, which they already run. +2.4k stars this week. Read the source before adopting. https://github.com/google-labs-code/stitch-skills
 - Claude Code 2.1.332 serves skills from MCP servers (beta) as `server:skill`. With about 156 skills, check the `/` menu and context size after updating. https://code.claude.com/docs/en/changelog
-- `plannotator`: plan/annotate/review workspace for agents. Overlaps superpowers + devil-advocate, so no action. https://github.com/backnotprop/plannotator
+- `plannotator`: plan/annotate/review workspace for agents. Overlaps superpowers + devil-advocate. https://github.com/backnotprop/plannotator
 - `chrome-devtools-mcp`: overlaps the playwright MCP. Only worth a look if Phase 5 needs Lighthouse/perf traces. https://github.com/ChromeDevTools/chrome-devtools-mcp
 - `kajisho5/ffmpeg-skill`: 3k stars in a week from an unfamiliar account. Treat as UNVERIFIED and possible bait. It overlaps hyperframes/brag anyway. https://github.com/kajisho5/ffmpeg-skill
 
 ## Claude Code changelog impact
 
-- **2.1.332 (Nov 25):** new `PreSkillShellCommand` hook event, which can refuse a skill's inline shell commands as it loads. Older CLIs show a dialog if settings name it, so update the CLI before using it. The `computer-use` skill name is now reserved on Macs. Not relevant on Windows.
+- **2.1.332 (Nov 25):** new `PreSkillShellCommand` hook event, which can refuse a skill's inline shell commands as it loads. Older CLIs show a dialog if settings name it, so update the CLI before using it. The `computer-use` skill name is now reserved on Macs.
 - **2.1.331 (Nov 23):** **Windows:** an `HKLM` managed-settings registry policy now outranks `managed-settings.json`, and a broken value can stop start-up. `PermissionDenied` hook `retry: true` now means "retry only if you asked for that call". Check whether `sprint-gate.js` relies on the old meaning. Managed `extraKnownMarketplaces` auto-update on or after Nov 30 unless `"autoUpdate": false`.
 - **2.1.330 (Nov 20):** skills with a `model` setting (other than `context: fork`) no longer switch subagents/compaction to that model. None of the repo's `skills/*/SKILL.md` set `model:`. `/loop` and scheduled tasks now run up to 30 days. More `rm` commands at root/home ask for approval.
 - No Anthropic engineering post this week affects this setup. The only one is "Migrating our Messages API to Rust", Nov 25.
