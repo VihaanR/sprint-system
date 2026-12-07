@@ -20,15 +20,11 @@ No third change cleared the bar this week.
 - `/claude-api harness-audit` (2.1.335): flags harness code written for older models (loop limits, sub-agent use, injected reminders). It targets API agent code, so its fit for `sprint-gate.js` and the router is UNVERIFIED. https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
 - `Interrupt` hook event (2.1.335): could let `sprint-gate.js` log when you stop a stalled agy chain, as telemetry for the 12-18 min pain point. https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
 
-Skipped: elementalsouls/Claude-BugHunter (offensive-security bundle with very fast star growth, possible bait), stablyai/orca and mvanhorn/last30days-skill (already in the 11-18 report), obra/superpowers (already enabled).
-
 ## Claude Code changelog impact
 
 - **2.1.334, auto-compact now near 400K on 1M models** (also `-p`/SDK). Long sprints will compact earlier. `sprint-gate.js` already tells you to reload `Skill(phase-*)` after `advance`. After any compaction mid-phase, reload the current phase skill too. Check the value under `/config` > Auto-compact window.
-- **2.1.334, "Autocompact is thrashing"** now names oversized CLAUDE.md/AGENTS.md. Keep `AGENTS.md` short.
 - **2.1.335, `/mcp enable` / `/mcp disable` with no name** opens the MCP screen. Pass a server name, or type `all` to change every server.
 - **2.1.335, Windows `disableWindowsBashCommandSplit`** (managed setting): do not set it, because long commands may fail.
-- **2.1.336, `BASH_DEFAULT_BACKGROUND_TIMEOUT_MS`**: SDK and cloud sessions only, not needed locally.
 - **2.1.337, `/plugin install <git address>`**: installs from any git URL straight away. Only use it for repos you have read.
 - No deprecations or breaking changes affecting hooks, skills or worktrees found in 2.1.333 to 2.1.337.
 
