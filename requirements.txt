@@ -63,7 +63,7 @@
 # - understand-anything (Post-Graphify AST Architecture Tree & Viewer)
 # - caveman (Hybrid 65-75% Token Compression Protocol)
 # - acp (Active Context Pruning & Memory Offload Engine)
-# - api-anything, devils-advocate (Mandatory >= 15 Questions), impeccable,
+# - api-anything, impeccable,
 #   live-swarm-coding, fastapi-pro, async-python-patterns, rag-implementation,
 #   sql-optimization-patterns, security-auditor, python-testing-patterns,
 #   e2e-testing-patterns, tailwind-design-system, react-state-management,
